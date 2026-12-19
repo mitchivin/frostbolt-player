@@ -12,6 +12,9 @@ Current release: **1.5.1**. Free to use. Connect your own provider to get starte
 
 - **Provider types.** Xtream, M3U playlists from a link or a local file, and Stalker portals (Portal / MAC). Add an XMLTV guide link if your provider's guide is missing.
 - **TV guide.** Browse the main guide, Marathons (24/7 channels) and Live Events, when your provider has them.
+- **Movies & Series.** A tab beside Live TV with films and series from Cinemeta, played from the addons you install, with My List, Continue Watching and a Trailer button.
+- **Sports Hub.** A tab with every match on your channels, sorted by sport, with the score and minute for live matches and teams you can follow.
+- **Reminders.** Right-click a later programme in the guide, or pick a match, and choose Remind me. A Windows notification with a Watch button shows at the start time.
 - **Multiple sources per channel.** Keep matching feeds together, switch sources, and recover automatically when a feed fails.
 - **Playlist management.** Choose what appears in your guide, rename channels, upload your own channel logos, and manage favourites and custom lists.
 - **Programme information.** Choose guide data, hide channels with no guide data, and adjust timings when a schedule is out of sync.
@@ -36,17 +39,17 @@ This repository contains public product information and release downloads. The a
 
 ## Related
 
-- [DoodleDev](https://github.com/mitchivin/doodledev)
-- [PSP](https://github.com/mitchivin/psp)
-- [Game Boy](https://github.com/mitchivin/game-boy)
-- [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [DoodleDev](https://doodledev.app/about/)
+- [PSP](https://mitchivin.github.io/psp/)
+- [Game Boy](https://mitchivin.github.io/game-boy/)
+- [Game Boy Color](https://mitchivin.github.io/game-boy-color/)
 - [BUDDY](https://github.com/mitchivin/gbc-buddy)
-- [iPod Classic](https://github.com/mitchivin/ipod-classic)
-- [iPod Original](https://github.com/mitchivin/ipod-original)
-- [OP-XY](https://github.com/mitchivin/te-opxy)
-- [OP-1 Field](https://github.com/mitchivin/te-op1-field)
-- [Rugby 08](https://github.com/mitchivin/rugby08)
-- [MitchIvin XP](https://mitchivin.com/)
+- [iPod Classic](https://mitchivin.github.io/ipod-classic/)
+- [iPod Original](https://mitchivin.github.io/ipod-original/)
+- [OP-XY](https://mitchivin.github.io/te-opxy/)
+- [OP-1 Field](https://mitchivin.github.io/te-op1-field/)
+- [Rugby 08](https://mitchivin.github.io/rugby08/)
+- [MitchIvin XP](https://mitchivin.com)
 
 ## About
 
