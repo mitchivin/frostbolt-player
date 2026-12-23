@@ -52,6 +52,7 @@ This repository contains public product information and release downloads. The a
 - [OP-XY](https://mitchivin.github.io/te-opxy/)
 - [OP-1 Field](https://mitchivin.github.io/te-op1-field/)
 - [Rugby 08](https://mitchivin.github.io/rugby08/)
+- [uScore](https://uscore.club/)
 - [MitchIvin XP](https://mitchivin.com)
 
 ## About
