@@ -4,7 +4,7 @@ A desktop IPTV player for Windows. Browse your channels, see what's on, and watc
 
 **[Download for Windows](https://github.com/mitchivin/frostbolt-player/releases/latest) · [Website](https://frostbolt.xyz/)**
 
-Current release: **1.5.2**. Free to use. Connect your own provider to get started.
+Current release: **1.5.3**. Free to use. Connect your own provider to get started.
 
 ![Frostbolt Player main guide with a demo film playing](assets/main-guide.webp)
 
