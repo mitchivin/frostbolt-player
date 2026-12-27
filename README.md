@@ -4,7 +4,7 @@ An IPTV player for Windows, Android TV and Fire TV. Browse your channels, see wh
 
 **[Download for Windows](https://github.com/mitchivin/frostbolt-player/releases/latest) · [Download for your TV](https://frostbolt.xyz/tv/) · [Website](https://frostbolt.xyz/)**
 
-Current release: **1.5.4** for Windows and **0.13.0** for TV. Free to use. Connect your own provider to get started.
+Current release: **1.5.4** for Windows and **0.13.3** for TV. Free to use. Connect your own provider to get started.
 
 ![Frostbolt Player main guide with a demo film playing](assets/main-guide.webp)
 
