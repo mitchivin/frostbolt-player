@@ -49,6 +49,7 @@ This repository contains public product information and release downloads. The a
 - [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://mitchivin.github.io/ipod-classic/)
 - [iPod Original](https://mitchivin.github.io/ipod-original/)
+- [Kindle Keyboard](https://github.com/mitchivin/kindle-keyboard)
 - [OP-XY](https://mitchivin.github.io/te-opxy/)
 - [OP-1 Field](https://mitchivin.github.io/te-op1-field/)
 - [Rugby 08](https://mitchivin.github.io/rugby08/)
